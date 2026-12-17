@@ -86,6 +86,7 @@ Storage solutions for agent memory, context, and knowledge retrieval.
 
 Frameworks specifically designed for coordinating multiple AI agents.
 
+- [Ailin¹](https://github.com/ailinone/collective-intelligence) - Collective intelligence engine coordinating 100,000+ models through 30+ strategies across 240+ providers with verifiable, auditable results.
 - [CrewAI](https://github.com/joaomdmoura/crewAI) - Role-based multi-agent collaboration with task delegation and hierarchical planning.
 - [Microsoft AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework with customizable agent roles and behaviors.
 - [MetaGPT](https://github.com/geekan/MetaGPT) - Multi-agent framework that simulates software development teams with specialized roles.

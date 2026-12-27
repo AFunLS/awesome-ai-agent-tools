@@ -57,6 +57,7 @@ Reusable capabilities and integrations that extend agent functionality.
 - [2389 Research Skills](https://skills.2389.ai/) - Open-source Claude Code plugins and MCP servers for development workflows and testing.
 - [Microsoft Skills Repository](https://github.com/microsoft/skills) - Skills, MCP servers, and custom agents for Azure SDK and Microsoft AI Foundry integration.
 - [LangChain Tools](https://python.langchain.com/docs/integrations/tools/) - Extensive collection of pre-built tools and integrations for LangChain agents.
+- [Sofia MCP](https://github.com/badjilounes/sofia-mcp) - Connects AI agents to draft, schedule and publish social posts via Streamable HTTP and OAuth.
 - [WordPress MCP Adapter](https://developer.wordpress.org/news/2026/02/from-abilities-to-ai-agents-introducing-the-wordpress-mcp-adapter/) - Converts WordPress Abilities into MCP tools for AI agents.
 - [mcp-agent](https://github.com/lastmile-ai/mcp-agent) - Build effective agents using Model Context Protocol and workflow patterns.
 
